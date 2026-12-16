@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-234710-F205-BingBorsukHomogeneousNeighborhoodRetractsAreManifolds",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f5da750486c120302ab75cdde2aa806e326d719a656aab6c21c29eb252e50820",
+      "source": {
+        "revision": "6d593502df527cfab2c31efe7102c8964bd4bf56",
+        "path": "README.md",
+        "sha256": "88e7fa731527ebccf69cb13dfbedc72832d1060e0af910b70f8871af47434966",
+        "authors": [
+          "R. H. Bing",
+          "Karol Borsuk"
+        ],
+        "locator": "Halverson and Repovš, arXiv version 2, page 4, Section 3, Conjecture 3.1. Section 2 defines manifolds and homogeneity on page 2 and absolute neighborhood retracts on page 3.",
+        "prior_credit": "Halverson and Repovš attribute the conjecture and the low-dimensional results to Bing and Borsuk. Jakobsche states the compact formulation. Valov reports later compact counterexamples in dimensions six and above, attributed to a revised preprint by Bryant and Ferry.\n\nHalverson 与 Repovš 将猜想及低维结果归于 Bing 与 Borsuk。Jakobsche 给出紧致版本。Valov 报告了六维及更高维的紧致反例，并将这些反例归于 Bryant 与 Ferry 修订后的预印本。"
+      },
+      "reading": {
+        "en": {
+          "statement": "For every nonnegative integer $n$, is every nonempty separable metrizable space of Lebesgue covering dimension exactly $n$ that is topologically homogeneous and is an absolute neighborhood retract a topological $n$-manifold without boundary? This means that every point has an open neighborhood homeomorphic to an open subset of $\\mathbb{R}^n$.",
+          "title": "Bing–Borsuk conjecture on homogeneous absolute neighborhood retracts",
+          "value": "A formal statement makes clear exactly which local Euclidean structure must follow from the global symmetry, open covers and actual neighborhood retractions, and what a counterexample must satisfy."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $n$，若一个非空可分可度量空间的勒贝格覆盖维数恰为 $n$，在拓扑意义下具有齐性，且是绝对邻域收缩空间，它是否一定是无边界的拓扑 $n$ 维流形？也就是说，每一点是否都有一个开邻域同胚于 $\\mathbb{R}^n$ 的某个开子集？",
+          "title": "齐性绝对邻域收缩空间的 Bing–Borsuk 猜想",
+          "value": "形式化命题明确了整体的拓扑齐性、开覆盖和实际邻域收缩应当推出怎样的局部欧氏结构，也给出了检验反例所需的条件。"
+        }
+      }
+    }
+  }
 }
